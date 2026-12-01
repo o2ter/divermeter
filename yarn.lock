@@ -3594,10 +3594,10 @@ process-nextick-args@~2.0.0:
   resolved "https://registry.yarnpkg.com/process-nextick-args/-/process-nextick-args-2.0.1.tgz#7820d9b16120cc55ca9ae7792680ae7dba6d7fe2"
   integrity sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==
 
-proto.io@^0.0.304:
-  version "0.0.304"
-  resolved "https://registry.yarnpkg.com/proto.io/-/proto.io-0.0.304.tgz#8f12b13bd65446aee9eaa5f000f39277fa06f144"
-  integrity sha512-gOA0UYAZp0PuuRFPyGXssSsCfW6BSjxeVpQPS9LaIkbC4xriIrUuvw3KsYlot+Jfit4AQ+X96KR+VQhkua8Jbg==
+proto.io@^0.0.305:
+  version "0.0.305"
+  resolved "https://registry.yarnpkg.com/proto.io/-/proto.io-0.0.305.tgz#5224a81da8d3bca2c0cc4bc54a07f9b019590128"
+  integrity sha512-Kl+WmXZyqL3WvbFrdYlO0mGZq1lvwnYfBPyO4Bz64jCC5LtakNjnZWt4xfVxTW/cpbqmW+hGKiG7RHc0txXrmg==
   dependencies:
     "@google-cloud/storage" "^7.16.0"
     "@o2ter/crypto-js" "^0.0.7"
